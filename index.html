@@ -50,7 +50,7 @@
           <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
         </svg>
       </button>
-      <button class="btn primary btn-sm" type="button" data-open-dialog>Попробовать</button>
+      <a class="btn primary btn-sm" href="https://www.rustore.ru/catalog/app/com.financetrek.app" target="_blank" rel="noopener noreferrer">Скачать</a>
     </div>
   </div>
 </header>
@@ -62,7 +62,7 @@
     <div class="hero-text">
       <div class="eyebrow">
         <span class="dot" aria-hidden="true"></span>
-        <span>Android · Готовится к выходу</span>
+        <span>Android · Уже в RuStore</span>
       </div>
 
       <h1>Знайте, <span class="gradient-text">куда&nbsp;уходят</span> ваши&nbsp;деньги</h1>
@@ -74,12 +74,12 @@
       </p>
 
       <div class="actions">
-        <button class="btn primary" type="button" data-open-dialog>
-          <span>Хочу попробовать первым</span>
+        <a class="btn primary" href="https://www.rustore.ru/catalog/app/com.financetrek.app" target="_blank" rel="noopener noreferrer">
+          <span>Скачать в RuStore</span>
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M5 12h14M13 5l7 7-7 7"></path>
           </svg>
-        </button>
+        </a>
         <a class="btn ghost" href="#screens">Смотреть экраны</a>
       </div>
 
@@ -428,8 +428,8 @@
       <div class="final-glow" aria-hidden="true"></div>
       <img class="final-icon" src="icon.png" alt="" width="56" height="56">
       <h2>Знайте, куда уходят ваши деньги</h2>
-      <p>Приложение готовится к выходу. Хотите попробовать одним из первых?</p>
-      <button class="btn primary" type="button" data-open-dialog>Хочу попробовать первым</button>
+      <p>ФинансТрек уже в RuStore. Установите и запишите первую трату за минуту.</p>
+      <a class="btn primary" href="https://www.rustore.ru/catalog/app/com.financetrek.app" target="_blank" rel="noopener noreferrer">Скачать в RuStore</a>
       <p class="cue">Основные возможности бесплатно · Есть подписка Plus · Без рекламы · Android</p>
     </div>
   </section>
@@ -453,26 +453,6 @@
   </footer>
 </main>
 
-<!-- Окно «в разработке» -->
-<dialog id="soon">
-  <div class="dialog-head">
-    <h2>Приложение ещё в разработке</h2>
-    <button class="icon-btn" type="button" data-close-dialog aria-label="Закрыть">
-      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <line x1="18" y1="6" x2="6" y2="18"></line>
-        <line x1="6" y1="6" x2="18" y2="18"></line>
-      </svg>
-    </button>
-  </div>
-
-  <p>ФинансТрек пока не вышел в магазины. Скоро мы начнём искать людей, которые попробуют его первыми и подскажут, что улучшить.</p>
-  <p><b>Набор тестировщиков откроется скоро.</b> Загляните сюда чуть позже — здесь появится способ записаться. Понадобится телефон на Android.</p>
-
-  <div class="actions dialog-actions">
-    <button class="btn primary" type="button" data-close-dialog>Понятно</button>
-  </div>
-</dialog>
-
 <dialog id="viewer" class="viewer" aria-label="Просмотр экрана">
   <button class="icon-btn viewer-close" type="button" data-close-viewer aria-label="Закрыть">
     <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -494,21 +474,6 @@
 
 <script>
   (function () {
-    var dialog = document.getElementById('soon');
-    document.querySelectorAll('[data-open-dialog]').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        if (dialog.showModal) dialog.showModal();
-
-      });
-    });
-    dialog.querySelectorAll('[data-close-dialog]').forEach(function (btn) {
-      btn.addEventListener('click', function () { dialog.close(); });
-    });
-    dialog.addEventListener('click', function (e) {
-      if (e.target === dialog) dialog.close();
-    });
-
-
     // Просмотр скриншотов галереи крупно: нажатие на экран, листание
     // стрелками (на экране и на клавиатуре) и смахиванием, Esc — закрыть.
     var viewer = document.getElementById('viewer');
