@@ -322,6 +322,7 @@ main.landing { padding: 0; max-width: none; }
   gap: 12px;
 }
 @media (max-width: 480px) { .actions .btn { width: 100%; } }
+.final .actions { justify-content: center; }
 .cue {
   color: var(--muted);
   font-size: 13.5px;
